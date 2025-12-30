@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICAI CMS - Admin Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .expert-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            background: #dcfce7;
+            color: #15803d;
+            border: 1px solid #bbf7d0;
+            padding: 4px 8px;
+            border-radius: 100px;
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .expert-highlight {
+            border: 2px solid #15803d !important;
+            background-color: #f0fdf4 !important;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <!-- Dashboard Container -->
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="white" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path d="M2 17L12 22L22 17" stroke="white" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path d="M2 12L12 17L22 12" stroke="white" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </div>
+                <h2>ICAI CMS</h2>
+            </div>
+
+                        <ul class="nav-menu">
+                <li class="nav-item" id="nav-dashboard">
+                    <a href="dashboard.html" class="nav-link">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" class="nav-icon">
+                            <rect x="3" y="3" width="7" height="7" rx="1" stroke="currentColor" stroke-width="2" />
+                            <rect x="14" y="3" width="7" height="7" rx="1" stroke="currentColor" stroke-width="2" />
+                            <rect x="14" y="14" width="7" height="7" rx="1" stroke="currentColor" stroke-width="2" />
+                            <rect x="3" y="14" width="7" height="7" rx="1" stroke="currentColor" stroke-width="2" />
+                        </svg>
+                        Dashboard
+                    </a>
+                </li>
+                
+                <!-- USER MANAGEMENT GROUP -->
+                <li class="nav-item" id="nav-users">
+                    <a href="users.html" class="nav-link">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" class="nav-icon">
+                            <path d="M20 21V19C20 17.9391 19.5786 16.9217 18.8284 16.1716C18.0783 15.4214 17.0609 15 16 15H8C6.93913 15 5.92172 15.4214 5.17157 16.1716C4.42143 16.9217 4 17.9391 4 19V21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            <circle cx="12" cy="7" r="4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        User Management
+                    </a>
+                    <!-- Submenu -->
+                    <ul class="nav-submenu">
+                        <li class="nav-item" id="nav-committee">
+                            <a href="committee_members.html" class="nav-link">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" class="nav-icon" style="opacity:0.7;">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                    <circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                                Committee members
+                            </a>
+                        </li>
+                        <li class="nav-item" id="nav-members">
+                            <a href="members.html" class="nav-link">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" class="nav-icon" style="opacity:0.7;">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                    <circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                                End customers
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+
+                <li class="nav-item" id="nav-events">
+                    <a href="events.html" class="nav-link">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" class="nav-icon">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2" stroke="currentColor" stroke-width="2" />
+                            <line x1="16" y1="2" x2="16" y2="6" stroke="currentColor" stroke-width="2" />
+                            <line x1="8" y1="2" x2="8" y2="6" stroke="currentColor" stroke-width="2" />
+                            <line x1="3" y1="10" x2="21" y2="10" stroke="currentColor" stroke-width="2" />
+                        </svg>
+                        Events
+                    </a>
+                </li>
+                <li class="nav-item" id="nav-publications">
+                    <a href="publications.html" class="nav-link">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" class="nav-icon">
+                            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        Publications
+                    </a>
+                </li>
+                <li class="nav-item" id="nav-announcements">
+                    <a href="announcements.html" class="nav-link">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" class="nav-icon">
+                            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M13.73 21a2 2 0 0 1-3.46 0" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        Announcements
+                    </a>
+                </li>
+                <li class="nav-item" id="nav-forum">
+                    <a href="forum.html" class="nav-link active">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" class="nav-icon">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        Forum
+                    </a>
+                </li>
+                <li class="nav-item" id="nav-suggestions">
+                    <a href="suggestions.html" class="nav-link">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" class="nav-icon">
+                            <path d="M9.663 17h4.673M12 3a7 7 0 0 1 7 7c0 2.33-1 4.31-2.6 5.6C15.5 16.2 15 17 15 18v2h-6v-2c0-1-.5-1.8-1.4-2.4C6 14.3 5 12.3 5 10a7 7 0 0 1 7-7z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        Suggestions
+                    </a>
+                </li>
+                <li class="nav-item" id="nav-whats-new">
+                    <a href="whats_new.html" class="nav-link">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" class="nav-icon">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            <polyline points="14 2 14 8 20 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            <line x1="16" y1="13" x2="8" y2="13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            <line x1="16" y1="17" x2="8" y2="17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            <polyline points="10 9 9 9 8 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        Whatssnew
+                    </a>
+                </li>
+                <li class="nav-item" id="nav-surveys">
+                    <a href="surveys.html" class="nav-link">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" class="nav-icon">
+                            <path d="M9 11l3 3L22 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        Form&Survey
+                    </a>
+                </li>
+                <li class="nav-item" id="nav-notifications">
+                    <a href="notifications.html" class="nav-link">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" class="nav-icon">
+                            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M13.73 21a2 2 0 0 1-3.46 0" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            <circle cx="18" cy="4" r="3" fill="#ef4444" stroke="none" />
+                        </svg>
+                        Notifications
+                    </a>
+                </li>
+                <li class="nav-item" id="nav-support">
+                    <a href="help_support.html" class="nav-link">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" class="nav-icon">
+                            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" />
+                            <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            <line x1="12" y1="17" x2="12.01" y2="17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        help&Support
+                    </a>
+                </li>
+            </ul>
+
+            <div class="sidebar-footer">
+                <a href="profile.html" style="text-decoration: none; color: inherit;">
+                    <div class="user-profile">
+                        <div class="avatar">SA</div>
+                        <div class="user-info">
+                            <h4>Suneel (You)</h4>
+                            <span>Super Admin</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="header-bar">
+                <div class="header-title">
+                    <h1>Forum Topic</h1>
+                    <nav aria-label="breadcrumb">
+                        <ol
+                            style="list-style: none; display: flex; gap: 8px; font-size: 13px; color: var(--text-muted); padding: 0; margin-top: 4px;">
+                            <li><a href="forum.html" style="color: inherit; text-decoration: none;">Forum</a>
+                            </li>
+                            <li>/</li>
+                            <li style="color: var(--text-main);">Clarification on New Tax Regime Deductions</li>
+                        </ol>
+                    </nav>
+                </div>
+                <div class="header-actions">
+                    <button class="btn-primary"
+                        style="background: transparent; border: 1px solid var(--glass-border); color: #ef4444;"
+                        onclick="if(confirm('Delete this topic?')) window.location.href='forum.html'">
+                        Delete Topic
+                    </button>
+                    <button class="btn-primary" onclick="alert('Thread closed!');">
+                        Close Thread
+                    </button>
+                </div>
+            </header>
+
+            <div class="content-section" style="max-width: 900px; margin: 0 auto;">
+                <!-- Question -->
+                <div class="info-card"
+                    style="background: #fff; padding: 24px; border: 1px solid var(--border-color); border-radius: 8px; margin-bottom: 24px;">
+                    <div style="display: flex; align-items: flex-start; gap: 16px;">
+                        <div
+                            style="min-width: 48px; width: 48px; height: 48px; background: #e0e7ff; color: #4338ca; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 20px;">
+                            RS</div>
+                        <div style="flex: 1;">
+                            <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+                                <div>
+                                    <h3 style="font-size: 20px; font-weight: 600; margin-bottom: 4px;">Clarification on
+                                        New Tax Regime Deductions</h3>
+                                    <div style="font-size: 13px; color: var(--text-muted);">
+                                        Posted by <span style="font-weight: 500; color: var(--text-main);">Rahul
+                                            Sharma</span> • Oct 20, 2024 at 10:30 AM
+                                    </div>
+                                </div>
+                                <span class="badge"
+                                    style="background:#e0e7ff; color:#4338ca; border:1px solid #c7d2fe; height: fit-content;">Taxation</span>
+                            </div>
+                            <p style="color: var(--text-secondary); line-height: 1.6;">
+                                I have a query regarding the standard deduction under the new tax regime for FY 2023-24.
+                                Is the standard deduction of Rs. 50,000 applicable for pensioners as well under section
+                                115BAC?
+                                Some sources say yes, some say no. Can an expert clarify?
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 16px;">
+                    <h3 style="font-size: 16px; font-weight: 600;">12 Replies</h3>
+                    <div style="height: 1px; background: var(--border-color); flex: 1;"></div>
+                </div>
+
+                <!-- Expert Answer (Already marked) -->
+                <div class="info-card expert-highlight" style="padding: 24px; border-radius: 8px; margin-bottom: 16px;">
+                    <div style="display: flex; align-items: flex-start; gap: 16px;">
+                        <div
+                            style="min-width: 40px; width: 40px; height: 40px; background: #dcfce7; color: #15803d; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 16px; font-weight: 600;">
+                            ET</div>
+                        <div style="flex: 1;">
+                            <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+                                <div>
+                                    <div
+                                        style="font-size: 14px; font-weight: 600; color: var(--text-main); display: flex; align-items: center; gap: 8px;">
+                                        Expert Team (Admin)
+                                        <span class="expert-badge">
+                                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none"
+                                                stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                                                stroke-linejoin="round">
+                                                <polyline points="20 6 9 17 4 12"></polyline>
+                                            </svg>
+                                            Expert Answer
+                                        </span>
+                                    </div>
+                                    <div style="font-size: 12px; color: var(--text-muted);">Reply posted 2 hours ago
+                                    </div>
+                                </div>
+                            </div>
+                            <p style="color: var(--text-secondary); line-height: 1.6;">
+                                Yes, the standard deduction of Rs. 50,000 is available to pensioners under the New Tax
+                                Regime (Section 115BAC) starting from FY 2023-24. This was introduced in the Finance Act
+                                2023.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Normal Reply -->
+                <div class="info-card"
+                    style="background: #fff; padding: 24px; border: 1px solid var(--border-color); border-radius: 8px; margin-bottom: 16px;">
+                    <div style="display: flex; align-items: flex-start; gap: 16px;">
+                        <div
+                            style="min-width: 40px; width: 40px; height: 40px; background: #f3f4f6; color: #4b5563; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 16px; font-weight: 600;">
+                            PV</div>
+                        <div style="flex: 1;">
+                            <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+                                <div>
+                                    <div style="font-size: 14px; font-weight: 600; color: var(--text-main);">Priya Verma
+                                    </div>
+                                    <div style="font-size: 12px; color: var(--text-muted);">Reply posted 1 day ago</div>
+                                </div>
+                                <button class="btn-secondary" style="padding: 4px 8px; font-size: 12px;"
+                                    onclick="markAsExpert(this)">Mark as Expert Answer</button>
+                            </div>
+                            <p style="color: var(--text-secondary); line-height: 1.6;">
+                                Thank you for asking this. I had the same doubt.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Admin Reply Box -->
+                <div class="reply-section"
+                    style="background: #fff; padding: 24px; border-radius: 8px; border: 1px solid var(--border-color); margin-top: 32px;">
+                    <h3 style="font-size: 16px; font-weight: 600; margin-bottom: 16px;">Post a Reply</h3>
+                    <form onsubmit="event.preventDefault(); alert('Reply posted!');">
+                        <textarea placeholder="Write your answer or comment here..."
+                            style="width: 100%; height: 120px; padding: 12px; border: 1px solid var(--border-color); border-radius: 8px; margin-bottom: 16px; font-family: inherit; resize: vertical;"></textarea>
+
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <label style="display: flex; align-items: center; gap: 8px; font-size: 14px;">
+                                <input type="checkbox"> Post as Expert Answer
+                            </label>
+                            <button type="submit" class="btn-primary">
+                                Post Reply
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <!-- Script for Expert Answer Interaction -->
+    <script>
+        function markAsExpert(btn) {
+            if (confirm('Are you sure you want to mark this answer as the Expert Answer?')) {
+                const card = btn.closest('.info-card');
+                card.classList.add('expert-highlight');
+
+                // Remove button
+                btn.remove();
+
+                // Add badge
+                const nameDiv = card.querySelector('div[style*="font-weight: 600; color: var(--text-main);"]');
+                const badge = document.createElement('span');
+                badge.className = 'expert-badge';
+                badge.innerHTML = '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> Expert Answer';
+                nameDiv.appendChild(badge);
+
+                alert('Answer marked as Expert Answer!');
+            }
+        }
+    </script>
+</body>
+
+</html>
